@@ -1,0 +1,5 @@
+[Happy Jumping](https://www.youtube.com/watch?v=Cfe5UQ-1L9Q&list=PL0EpikNmjs2CYUMePMGh3IjjP4tQlYqji)
+[Smooth minimum for SDFs - Inigo Quilez](https://iquilezles.org/articles/smin/)
+[Mix - Book of Shaders](https://thebookofshaders.com/glossary/?search=mix)
+[Smoothstep - Book of Shaders](https://thebookofshaders.com/glossary/?search=smoothstep)
+[Random - Book of Shaders](https://thebookofshaders.com/10/)
