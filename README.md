@@ -5,7 +5,7 @@ A 3D virtual-pet game rendered entirely with raymarching in a GLSL fragment shad
 ![Gameplay screenshot](screenshot-gameplay.png)
 <!-- TODO: add a screenshot or short GIF of the game, saved as screenshot-gameplay.png -->
 
-Final project for CS 40: Computer Graphics (Fall 2025), built with Jules Cruz and Paris Kampel (see [My role](#my-role)). It is built on the course's Qt and OpenGL starter code, written by Andrew Danner at Swarthmore College.
+Final project for CS 40: Computer Graphics (Fall 2025), built with two other students (see [My role](#my-role)). It is built on the course's Qt and OpenGL starter code, written by Andrew Danner at Swarthmore College.
 
 ## Gameplay
 
