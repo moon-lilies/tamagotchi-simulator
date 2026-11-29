@@ -2,8 +2,9 @@
 
 A 3D virtual-pet game rendered entirely with raymarching in a GLSL fragment shader and driven by a Qt 6 and C++ application. Care for a bouncing blob pet by pressing buttons to pet, play with, feed, clean, discipline, and put it to bed. Its needs drain constantly, and if you neglect it for too long, it explodes.
 
-![Gameplay screenshot](screenshot-gameplay.png)
-<!-- TODO: add a screenshot or short GIF of the game, saved as screenshot-gameplay.png -->
+![The pet's animation states](animation-states.png)
+
+*The pet's animation states, rendered from the project's raymarching shader: idle, feed, pet, play, clean, sleep, discipline, and death.*
 
 Final project for CS 40: Computer Graphics (Fall 2025), built with two other students (see [My role](#my-role)). It is built on the course's Qt and OpenGL starter code, written by Andrew Danner at Swarthmore College.
 
@@ -22,6 +23,10 @@ Final project for CS 40: Computer Graphics (Fall 2025), built with two other stu
 - **Connecting the game logic to the shader.** The game state lives in a C++ `QOpenGLWidget` subclass with a 20 ms timer, and it sends integer uniform flags such as `being_fed`, `sleeping`, `dead`, and animation start times into the shader every frame. The shader checks those flags and plays the matching animation, which lets events in the application drive what you see on screen.
 - **Lighting and material changes.** Sleeping dims the light source in the lighting function, while discipline and death fade the pet's color using `smoothstep` and `mix`.
 - **Qt interface.** The buttons were added in Qt Designer and connected to slots on the widget, and the status messages appear through a signal to the window.
+
+## Try the shader in your browser
+
+The game itself needs Qt to build, but the shader can run in any browser. [`shadertoy/tamagotchi.glsl`](shadertoy/tamagotchi.glsl) is a version of the project's raymarcher that cycles through every animation on its own. To view it, go to [shadertoy.com/new](https://www.shadertoy.com/new), paste the file's contents into the editor, and press the play button. Near the bottom of the file, you can set `FORCE_STATE` to hold a single animation instead of cycling.
 
 ## Tech stack
 
@@ -49,6 +54,7 @@ The build links the `shaders` folder next to the executable, so run the program 
 | `shaders/fshader.glsl` | The raymarching shader: scene, pet, animations, lighting, and shadows |
 | `shaders/vshader.glsl` | Vertex shader for the full-screen quad the scene is drawn on |
 | `shaders/fshader_orig.glsl` | The earlier raymarching shader the project started from |
+| `shadertoy/tamagotchi.glsl` | Browser-friendly version of the shader that cycles through the animations |
 | `mainwindow.*`, `main.cpp` | Qt window and application setup |
 | `final_writeup.md` | Full project write-up |
 | `references.md` | Sources and references |
